@@ -2,7 +2,6 @@
 
 🎓 BTech Computer Science Student  
 💡 Aspiring Software Development Engineer
-
 🚀 Passionate about building impactful real-world applications  
 
 ---
