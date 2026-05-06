@@ -35,15 +35,6 @@ Git | GitHub | MySQL
 
 ---
 
-## 📊 GitHub Stats
-
-![Afiya's GitHub stats](https://github-readme-stats.vercel.app/api?username=afiya525&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=afiya525&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=afiya525&theme=tokyonight)
----
-
 ## 📫 Connect With Me  
 
 - 🔗 LinkedIn: (https://www.linkedin.com/in/afiya-fathima/)
